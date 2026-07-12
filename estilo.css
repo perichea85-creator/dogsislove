@@ -1,0 +1,16 @@
+*{
+    /* background-color: #EAF6FF; */
+    background-color: #f8cbde;
+}
+h1{
+    border-color: palevioletred;
+    text-align: center;
+    
+}
+i{
+    background-color: palevioletred;
+}
+a:hover{
+    opacity: 50%;
+}
+
